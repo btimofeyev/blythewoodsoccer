@@ -132,7 +132,7 @@ export function HeroMinimal({
             <LinkButton href={tryoutHref} className="min-h-12 px-6 text-sm">
               {tryoutLabel}
             </LinkButton>
-            <LinkButton href="https://playmetrics.com/login" variant="secondary" className="min-h-12 px-6 text-sm">
+            <LinkButton href="https://app.playmetrics.com/login" variant="secondary" className="min-h-12 px-6 text-sm">
               Player Login
             </LinkButton>
           </motion.div>

@@ -90,7 +90,7 @@ export function HeroLiveCards({
               <LinkButton href={tryoutInfo.href}>
                 Register for Tryouts
               </LinkButton>
-              <LinkButton href="https://playmetrics.com/login" variant="secondary">
+              <LinkButton href="https://app.playmetrics.com/login" variant="secondary">
                 Coach/Parent Login
               </LinkButton>
             </motion.div>

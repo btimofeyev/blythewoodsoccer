@@ -2,9 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { programsConfig } from "@/config/programs.config";
-import { heroCarouselSlides, siteConfig } from "@/config/site.config";
+import { siteConfig } from "@/config/site.config";
 import { linksConfig } from "@/config/links.config";
-import { HeroCarousel } from "@/components/hero-carousel";
+import { EvaluationsHero } from "@/components/evaluations-hero";
 import { RegistrationPopup } from "@/components/registration-popup";
 import { CtaButton } from "@/components/cta-button";
 import { LinkButton } from "@/components/link-button";
@@ -23,7 +23,7 @@ export default async function Home() {
     <>
       <RegistrationPopup />
       <MobileRegistrationBar />
-      <HeroCarousel slides={heroCarouselSlides} />
+      <EvaluationsHero />
 
       <section className="relative border-t border-white/10 bg-[var(--color-bg)] py-14 lg:py-24">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,var(--color-accent-glow),transparent_30%),radial-gradient(circle_at_bottom_right,var(--color-accent-soft),transparent_42%)]" />
@@ -216,15 +216,14 @@ export default async function Home() {
                 Ready to get started?
               </h2>
               <p className="mt-5 text-base leading-7 text-[var(--color-text-muted)] sm:text-lg">
-                Register for MLS GO recreation or contact the club about Junior Academy and Select
-                programs.
+                Join our free Academy and Select evaluations on December 5, or explore MLS GO recreation.
               </p>
             </div>
           </Reveal>
           <Reveal delay={0.08}>
             <div className="grid gap-3 sm:flex sm:flex-wrap">
-              <LinkButton href={linksConfig.recreationalRegistration} className="w-full active:scale-[0.98] sm:w-auto">
-                Register for MLS GO
+              <LinkButton href={linksConfig.evaluations} className="w-full active:scale-[0.98] sm:w-auto">
+                Register for Evaluations
               </LinkButton>
               <CtaButton href={linksConfig.contact} variant="secondary" className="w-full active:scale-[0.98] sm:w-auto">
                 Contact for Competitive

@@ -136,8 +136,8 @@ export function SiteHeader() {
           >
             Log In
           </Link>
-          <LinkButton href={linksConfig.recreationalRegistration} className="min-h-10 px-4 py-2">
-            Register for MLS GO
+          <LinkButton href={linksConfig.evaluations} className="min-h-10 px-4 py-2">
+            Free Evaluations
           </LinkButton>
         </div>
 
@@ -157,11 +157,11 @@ export function SiteHeader() {
           <div className="mx-auto max-h-[calc(100dvh-4.25rem)] max-w-7xl overflow-y-auto overscroll-contain px-5 py-5 sm:max-h-[calc(100dvh-5rem)] sm:px-8">
             <div className="mb-5 grid gap-3">
               <LinkButton
-                href={linksConfig.recreationalRegistration}
+                href={linksConfig.evaluations}
                 className="w-full"
                 onClick={closeMenu}
               >
-                Register for MLS GO
+                Register for Evaluations
               </LinkButton>
               <CtaButton
                 href={linksConfig.contact}

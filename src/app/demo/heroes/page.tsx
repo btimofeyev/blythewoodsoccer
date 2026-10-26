@@ -426,7 +426,7 @@ function HeroMinimal() {
             <LinkButton href={tryoutInfo.href} className="min-h-12 px-6 text-sm">
               {tryoutInfo.label}
             </LinkButton>
-            <LinkButton href="https://playmetrics.com/login" variant="secondary" className="min-h-12 px-6 text-sm">
+            <LinkButton href="https://app.playmetrics.com/login" variant="secondary" className="min-h-12 px-6 text-sm">
               Player Login
             </LinkButton>
           </motion.div>
@@ -536,7 +536,7 @@ function HeroLiveCards() {
               className="mt-8 flex flex-wrap gap-3"
             >
               <LinkButton href={tryoutInfo.href}>Register for Tryouts</LinkButton>
-              <LinkButton href="https://playmetrics.com/login" variant="secondary">
+              <LinkButton href="https://app.playmetrics.com/login" variant="secondary">
                 Coach/Parent Login
               </LinkButton>
             </motion.div>

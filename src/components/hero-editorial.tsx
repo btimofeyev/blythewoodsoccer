@@ -16,7 +16,7 @@ type HeroEditorialProps = {
 
 const TRYOUT_CTA = {
   label: "Register for Tryouts",
-  href: "https://playmetrics.com/signup?clubToken=TG9naW4tQ2x1Yi52MS0xNDE1LTE3Nzg5ODI3OTh8TWsvY1o3MVpmdVV6Zko4N1RvZWRuWGlsak5HQk5DVHh3RDAvTld2UTh0Zz0=",
+  href: "https://app.playmetrics.com/signup?clubToken=TG9naW4tQ2x1Yi52MS0xNDE1LTE3Nzg5ODI3OTh8TWsvY1o3MVpmdVV6Zko4N1RvZWRuWGlsak5HQk5DVHh3RDAvTld2UTh0Zz0=",
 };
 
 export function HeroEditorial({ slides, newsItems, openings }: HeroEditorialProps) {
