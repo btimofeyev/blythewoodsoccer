@@ -201,7 +201,7 @@ export const programsConfig: ProgramPage[] = [
       "Richland County Wellness Center, 306 Flora Drive, Columbia, SC 29223.",
     ],
     howToStart: [
-      "Open PlayMetrics and select Spring 2027 MLS GO during registration.",
+      "Follow the registration link and sign in to PlayMetrics for Spring 2027 MLS GO.",
       "Watch for your team assignment and practice time in PlayMetrics.",
     ],
     seasonLabel: "Spring 2027",
