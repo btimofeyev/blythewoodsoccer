@@ -180,92 +180,45 @@ export const programsConfig: ProgramPage[] = [
     title: "Recreational Soccer",
     ageBand: "MLS GO",
     summary:
-      "Fall 2026 MLS GO recreational soccer with official MLS gear, Coerver-led training, and Friday night games at Richland County Wellness Center.",
+      "Spring 2027 co-ed MLS GO recreational soccer with weekday practices and Friday night games at Richland County Wellness Center.",
     heroImage: "/images/recreation-family.png",
-    intro:
-      "Blythewood MLS GO keeps recreational soccer affordable, organized, and fun. Families get one-hour Coerver practices focused on skills and technical ability, Friday night games, and official MLS team uniforms included with every registration—all at Richland County Wellness Center.",
+    intro: "Join Blythewood Soccer Club for a spring of co-ed MLS GO soccer at Richland County Wellness Center.",
     forPlayers: [
       "First-time players who want a positive introduction to the game.",
-      "Returning families looking for a lower-pressure seasonal league with strong organization.",
-      "Players of different experience levels who want to stay local and keep soccer fun.",
+      "Returning players looking to build skills in a recreational league.",
     ],
     highlights: [
-      "Open to all skill levels, from first-time players to young athletes building confidence.",
-      "Full MLS team uniform included with every registration: shirt, shorts, and socks from an MLS club.",
-      "One Charlotte FC ticket per registered child, with discounted family ticket options when available.",
+      "Co-ed teams for new and returning players.",
+      "Practices and games at one location.",
     ],
     developmentPoints: [
-      "One-hour Coerver Carolinas practice sessions focused on skills, ball mastery, and technical ability.",
-      "Practice times at 5, 6, or 7 PM on Tuesday, Wednesday, and Thursday.",
-      "Friday night games keep the weekly rhythm family-friendly while players build confidence on the field.",
+      "One-hour practices between 5 and 7 PM, Tuesday through Thursday.",
+      "Friday games at 6 PM give players a chance to use their skills.",
     ],
     scheduleDetails: [
-      "Registration runs June 11 through August 10, 2026 at the regular $110 rate.",
-      "Late registration is available August 10 through August 17, 2026 at $130.",
-      "Practices and games begin the week of August 17, 2026, with the last game on October 2, 2026.",
-      "All sessions are held at Richland County Wellness Center, 306 Flora Dr, Columbia, SC 29223.",
+      "Registration runs January 7 through March 1, 2027.",
+      "The first practice is March 9. The last game is May 7.",
+      "Richland County Wellness Center, 306 Flora Drive, Columbia, SC 29223.",
     ],
     howToStart: [
-      "Register through the MLS GO PlayMetrics link while the current registration window is open.",
-      "Watch for team, practice time, and calendar communication through PlayMetrics.",
-      "Arrive at RCWC ready for Coerver-led practices and Friday night games.",
+      "Open PlayMetrics and select Spring 2027 MLS GO during registration.",
+      "Watch for your team assignment and practice time in PlayMetrics.",
     ],
-    seasonLabel: "Fall 2026",
-    seasonTimeline: [
-      { label: "Regular registration", value: "June 11 – August 10, 2026 · $110" },
-      { label: "Late registration", value: "August 10 – August 17, 2026 · $130" },
-      { label: "Practices & games begin", value: "Week of August 17, 2026" },
-      { label: "Last game", value: "October 2, 2026" },
-      { label: "Location", value: "Richland County Wellness Center, 306 Flora Dr, Columbia, SC 29223" },
-      { label: "Practices", value: "Tue–Thu · 1-hour Coerver sessions at 5, 6, or 7 PM" },
-      { label: "Games", value: "Friday nights" },
-    ],
-    feeRows: [
-      {
-        format: "Regular registration",
-        ageGroups: "June 11 – August 10, 2026",
-        fee: "$110",
-        seasons: "Fall 2026",
-      },
-      {
-        format: "Late registration",
-        ageGroups: "August 10 – August 17, 2026",
-        fee: "$130",
-        seasons: "Fall 2026",
-      },
-    ],
-    feeNotes: [
-      "Regular registration for Fall 2026 is $110 through August 10, 2026.",
-      "Registration includes the seasonal league experience and a full MLS team uniform: shirt, shorts, and socks.",
-      "Each registered player receives one ticket to a Charlotte FC home match.",
-      "Financial support may be available through the MLS GO Play Fund for qualifying families.",
-    ],
+    seasonLabel: "Spring 2027",
     faq: [
       {
-        question: "What are the registration fees?",
-        answer:
-          "Regular registration is $110 from June 11 through August 10, 2026. Late registration is $130 from August 10 through August 17, 2026.",
-      },
-      {
-        question: "What does registration include?",
-        answer:
-          "Registration covers the Fall 2026 league experience, one-hour Coerver practice sessions, Friday night games, a full MLS team uniform (shirt, shorts, and socks), and one Charlotte FC ticket per registered child.",
-      },
-      {
-        question: "When and where do practices and games happen?",
-        answer:
-          "Practices and games begin the week of August 17, 2026 at Richland County Wellness Center (306 Flora Dr, Columbia, SC 29223). Coerver practices run Tuesday through Thursday at 5, 6, or 7 PM, and games are played on Friday nights. The last game of the season is October 2, 2026.",
-      },
-      {
         question: "When can families register?",
-        answer:
-          "Regular registration runs June 11 through August 10, 2026 at $110. Late registration runs August 10 through August 17, 2026 at $130.",
+        answer: "Registration opens January 7 and closes March 1, 2027. See PlayMetrics for fees.",
+      },
+      {
+        question: "Where are practices and games?",
+        answer: "Richland County Wellness Center, 306 Flora Drive, Columbia, SC 29223.",
       },
     ],
     primaryCtaLabel: "Register For MLS GO",
     primaryCtaHref: linksConfig.recreationalRegistration,
-    secondaryCtaLabel: "View Location",
-    secondaryCtaHref: "/fields/",
+    secondaryCtaLabel: "View Spring Flyer",
+    secondaryCtaHref: "/downloads/mls-go-spring-2027.png",
   },
 ];
 

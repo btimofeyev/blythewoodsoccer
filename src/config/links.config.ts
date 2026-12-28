@@ -1,7 +1,7 @@
 import { contactConfig } from "@/config/contact.config";
 
 const recreationalRegistration =
-  "https://app.playmetrics.com/signup?clubToken=TG9naW4tQ2x1Yi52MS0xNDE1LTE3ODYyNzQyMTR8aDdjTTNRazFMVHVqTXM0OXZrcVhDSll6MUJJZVpLdXRicGgzY250Um1qRT0=&program_id=109147";
+  "https://playmetrics.com/signup?clubToken=TG9naW4tQ2x1Yi52MS0xNDE1LTE3ODk0MTY1NjR8MWE1UlNzK2hWYjRZZUkzelAwSHh5Y3A3YnB6WnhsaThld1JzQlY1d0pwTT0=";
 
 export const linksConfig = {
   contact: contactConfig.formHref,

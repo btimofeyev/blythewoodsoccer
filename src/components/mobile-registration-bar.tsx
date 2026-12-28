@@ -45,9 +45,9 @@ export function MobileRegistrationBar() {
       <div className="mx-auto flex max-w-lg items-center gap-3">
         <div className="min-w-0 flex-1">
           <p className="text-[10px] font-semibold tracking-[0.2em] uppercase text-[var(--color-accent)]">
-            Fall registration open
+            Spring registration open
           </p>
-          <p className="mt-0.5 truncate text-sm text-white">June 11–Aug 10 · $110</p>
+          <p className="mt-0.5 truncate text-sm text-white">Jan 7 – Mar 1, 2027</p>
         </div>
         <Link
           href={linksConfig.recreationalRegistration}

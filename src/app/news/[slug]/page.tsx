@@ -69,7 +69,9 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
       </div>
 
       <div className="mx-auto mt-12 max-w-6xl px-6 sm:px-8 lg:px-12">
-        <div className="relative aspect-[4/3] overflow-hidden rounded-[2.25rem] border border-white/10 sm:aspect-[16/8]">
+        <div className={post.slug === "mls-go-spring-2027-season"
+          ? "relative mx-auto aspect-[3/4] max-w-lg"
+          : "relative aspect-[4/3] overflow-hidden rounded-[2.25rem] border border-white/10 sm:aspect-[16/8]"}>
           <Image
             src={post.coverImage}
             alt={post.title}

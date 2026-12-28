@@ -59,15 +59,15 @@ export const heroSlides: HeroSlide[] = [
   {
     id: "recreation",
     eyebrow: "MLS GO Recreation",
-    title: "Fall MLS GO registration is open.",
+    title: "Spring 2027 MLS GO registration",
     body:
-      "Register for Fall 2026 MLS GO recreational soccer. Practices and games begin the week of August 17 at Richland County Wellness Center with Coerver training and Friday night games.",
+      "Register for Spring 2027 MLS GO recreational soccer. Practices start March 9 at Richland County Wellness Center. Games are Fridays at 6 PM.",
     image: "/images/recreation-family.png",
     ctaLabel: "Register For MLS GO",
     ctaHref: linksConfig.recreationalRegistration,
     details: [
-      { label: "Regular registration", value: "June 11 – Aug 10 · $110" },
-      { label: "Season begins", value: "Week of August 17, 2026" },
+      { label: "Registration", value: "Jan 7 – Mar 1, 2027" },
+      { label: "Season begins", value: "March 9, 2027" },
       { label: "Location", value: "Richland County Wellness Center" },
     ],
     secondaryCtaLabel: "Explore Recreation",
@@ -118,9 +118,9 @@ export const heroAnnouncements: HeroAnnouncement[] = [
     id: "recreation-live",
     status: "Registration live",
     label: "MLS GO Recreation",
-    title: "Fall 2026 MLS GO registration is open.",
+    title: "Spring 2027 MLS GO registration",
     description:
-      "Regular registration runs June 11 through August 10, with practices and games beginning the week of August 17 at RCWC.",
+      "Registration runs January 7 through March 1. Practices begin March 9 at RCWC.",
     href: linksConfig.recreationalRegistration,
     ctaLabel: "Register For MLS GO",
   },
